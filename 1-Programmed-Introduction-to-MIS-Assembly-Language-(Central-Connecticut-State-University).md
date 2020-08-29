@@ -35,8 +35,8 @@ ex)\
 - [ ] The differences between processors are in the details of what operations are done in the "execute" phase of the basic machine cycle. 
 - [ ] Assembly language is used where the architecture of the processor must be visible
 - [ ] The most common use of assembly language is in programming embedded systems
-- [ ] the bytes of one machine instruction is stored in main memory
-- [ ] the bytes in main memory is fetched into a processor as needed
+- [ ] the byte of one machine instruction is stored in main memory
+- [ ] the byte in main memory is fetched into a processor as needed
 - [ ] data is also stored in main memory
 - [ ] most modern computer stores both data and instructions in main memory
 - [ ] each byte of main memory has an address

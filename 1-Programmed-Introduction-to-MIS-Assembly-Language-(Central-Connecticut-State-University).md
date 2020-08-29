@@ -54,3 +54,5 @@ ex)\
 - [ ]  An assembler creates an object module for each source file of assembly language. 
 - [ ] A library is a collection of object modules which can be linked to the object module of your program. 
 
+- [ ] Each type of processor has its own assembly language. 
+- [ ] but Each individual processor Machine language is an engineering decision that is unique to each processor family it belongs to.

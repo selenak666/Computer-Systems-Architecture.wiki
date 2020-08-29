@@ -1,6 +1,6 @@
 ### intro
 - [ ] The architecture of a computer is a logical description of its components and its basic operations. 
-- [ ] The architecture of a processor chip is a description of its basic components and its basic operations
+- [ ] The architecture of a processor chip is a logical description of its components and its basic operations. 
 - [ ] Each type of processor has its own assembly language
 - [ ] Studying an assembly language means studying the architecture of the corresponding processor
 - [ ] one (pure)assembly language statement correspond to one basic machine operation

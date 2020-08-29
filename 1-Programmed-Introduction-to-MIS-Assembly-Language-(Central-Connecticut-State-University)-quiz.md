@@ -96,3 +96,5 @@
  C.    translator  
  D.    emulator  
    
+***
+D A C A C D A C D

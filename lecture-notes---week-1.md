@@ -1,4 +1,4 @@
-## 1-1
+## 1-1 ) hands-on 
  * processor type : MIPS vs Intel 
  * MIPS Assembly Language (MAL) is for MIPS processor
  * MAL won't work on Intel processor

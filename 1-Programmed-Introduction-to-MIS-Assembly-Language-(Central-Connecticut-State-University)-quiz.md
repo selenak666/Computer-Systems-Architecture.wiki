@@ -99,5 +99,6 @@
 ***
 D A C A C D A C D
 ***
+8.\
 - [ ] Each type of processor has its own assembly language. 
 - [ ] but Each individual processor Machine language is an engineering decision that is unique to each processor family it belongs to.

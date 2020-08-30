@@ -11,5 +11,5 @@
 - octal notation : Three-bit groups are named using the first eight pattern names of hexadecimal
 -  octal notations start with a "0"
 
-ex) 111 010 001     0721  (octal)
+ex) 111 010 001     0721  (octal)\
 ex) 1111 1010 1101 1110     0xFADE (hexadecimal)

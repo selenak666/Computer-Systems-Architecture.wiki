@@ -97,7 +97,7 @@
  D.    emulator  
    
 ***
-D A C A C D A C D
+D A C A C  C A C D
 ***
 8.>>
 - [ ] Each type of processor has its own assembly language. 
